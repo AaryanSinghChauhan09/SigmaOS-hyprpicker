@@ -2,8 +2,8 @@
 name = "sigmaos_hyprpicker"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
-description = "SigmaOS hyprpicker component inspired by Linux Mint / Omarchy / Arch Linux."
+license = "GPL-3.0-or-later"
+description = "SigmaOS hyprpicker component SigmaOS-native component"
 
 [dependencies]
 
