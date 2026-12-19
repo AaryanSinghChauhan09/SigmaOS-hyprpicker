@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hyprpicker-maintenance
-description: Maintain SigmaOS-hyprpicker (system): SigmaOS SigmaOS-hyprpicker component
+description: "Maintain SigmaOS-hyprpicker (system): SigmaOS SigmaOS-hyprpicker component"
 ---
 
 # SigmaOS-hyprpicker Maintenance & Parity Skill
