@@ -3,7 +3,7 @@ name = "SigmaOS-hyprpicker"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-hyprpicker component"
+description = "hyprpicker — SigmaOS color picker utilities"
 upstream = []
 
 [contract]
