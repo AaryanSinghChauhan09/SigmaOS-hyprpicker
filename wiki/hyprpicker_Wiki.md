@@ -1,6 +1,6 @@
 # SigmaOS-hyprpicker Component Wiki
 
-SigmaOS SigmaOS-hyprpicker component
+hyprpicker — SigmaOS color picker utilities
 
 ## Component contract
 
