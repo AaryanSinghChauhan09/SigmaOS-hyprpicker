@@ -7,17 +7,17 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-hyprpicker
-- **Description:** SigmaOS SigmaOS-hyprpicker component
+- **Description:** hyprpicker — SigmaOS color picker utilities
 - **Implementation:** Rust crate — 3 source file(s), ~890 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-hyprpicker.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 3
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
