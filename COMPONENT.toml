@@ -7,7 +7,7 @@ description = "hyprpicker — SigmaOS color picker utilities"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hyprpicker"]
 depends_on = []
 
 [maturity]
