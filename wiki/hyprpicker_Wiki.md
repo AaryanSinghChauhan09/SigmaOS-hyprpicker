@@ -4,7 +4,7 @@ hyprpicker — SigmaOS color picker utilities
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hyprpicker`
 - **Maturity:** Implemented
 - **Language:** rust
 
