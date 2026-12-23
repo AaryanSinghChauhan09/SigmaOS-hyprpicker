@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** hyprpicker — SigmaOS color picker utilities
+- **Description:** SigmaOS color picker utilities
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-hyprpicker` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

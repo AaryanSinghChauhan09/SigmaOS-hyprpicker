@@ -1,6 +1,6 @@
 # SigmaOS-hyprpicker
 
-- **Description:** hyprpicker — SigmaOS color picker utilities
+- **Description:** SigmaOS color picker utilities
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~890 non-empty LOC
 - **Tests:** `tests/` present

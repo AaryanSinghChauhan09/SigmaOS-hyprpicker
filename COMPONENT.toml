@@ -3,7 +3,7 @@ name = "SigmaOS-hyprpicker"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "hyprpicker — SigmaOS color picker utilities"
+description = "SigmaOS color picker utilities"
 license = "GPL-3.0-or-later"
 upstream = []
 
