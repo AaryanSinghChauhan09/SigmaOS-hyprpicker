@@ -3,6 +3,7 @@ name = "sigmaos_hyprpicker"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprpicker"
 description = "SigmaOS color picker utilities"
 
 [dependencies]
