@@ -1,10 +1,10 @@
 # SigmaOS-hyprpicker
 
-SigmaOS color picker utilities.
+Color picker utilities.
 
 ## Overview
 
-`SigmaOS-hyprpicker` — SigmaOS color picker utilities. It follows the fleet-wide
+`SigmaOS-hyprpicker` — Color picker utilities. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

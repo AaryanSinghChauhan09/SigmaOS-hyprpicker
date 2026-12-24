@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-hyprpicker
-- **Description:** SigmaOS color picker utilities
+- **Description:** Color picker utilities
 - **Implementation:** Rust — 4 source file(s), ~900 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
